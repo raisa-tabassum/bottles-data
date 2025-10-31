@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "weight": 20,
+    "price": 1.5,
+    "usageDuration": "6 months",
+    "suitableFor": "cold"
+  },
+  {
+    "id": 2,
+    "brand": "Bisleri",
+    "capacity": "1L",
+    "material": "Plastic",
+    "weight": 35,
+    "price": 2.0,
+    "usageDuration": "6 months",
+    "suitableFor": "cold"
+  },
+  {
+    "id": 3,
+    "brand": "Nestle Pure Life",
+    "capacity": "750ml",
+    "material": "Plastic",
+    "weight": 25,
+    "price": 1.8,
+    "usageDuration": "6 months",
+    "suitableFor": "cold"
+  },
+  {
+    "id": 4,
+    "brand": "S'well",
+    "capacity": "500ml",
+    "material": "Stainless Steel",
+    "weight": 300,
+    "price": 25.0,
+    "usageDuration": "5 years",
+    "suitableFor": "hot & cold"
+  },
+  {
+    "id": 5,
+    "brand": "Hydro Flask",
+    "capacity": "1L",
+    "material": "Stainless Steel",
+    "weight": 450,
+    "price": 35.0,
+    "usageDuration": "5 years",
+    "suitableFor": "hot & cold"
+  }
+]
